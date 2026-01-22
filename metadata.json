@@ -1,0 +1,7 @@
+{
+  "name": "Wego Pedelecs - Dehradun's Premium EV Showroom",
+  "description": "Modern 3D-style business website for Wego Pedelecs, an electric scooter showroom in Dehradun, focusing on clean energy and smart urban transport.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
